@@ -1,7 +1,7 @@
 
 ### 👋 About Me
 
-Hi, I'm **Viyass S** — B.Tech CSE @ Vellore Institute of Technology (2022–2026), incoming SDE @ **Prodapt**.
+Hi, I'm **Viyass S** — B.Tech CSE @ Vellore Institute of Technology (2022–2026)
 
 🚀 I build across the stack — cloud-native serverless apps, ML-driven tools, and IoT/embedded systems.
 
