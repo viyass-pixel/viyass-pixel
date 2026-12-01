@@ -33,12 +33,12 @@ Fine-tuned a pretrained ResNet18 on ~2,500 TrashNet images to sort trash into 6 
 **🤖 VIYO AI — Agentic Personal AI Assistant**
 `LangGraph · Groq LLM · Streaming · Custom UI`
 Conversational assistant with a graph-based agentic architecture, switchable personas (Helpful Assistant, Senior Software Engineer, Creative Assistant, Concise Scholar), streaming responses, and a glassmorphic dark UI. Roadmap: RAG, long-term memory, multi-agent workflows, tool calling.
-🔗 [Repo](#) *(add link)*
+
 
 **📊 Customer Behavior Analysis Dashboard**
 `Power BI · Power Query · DAX · Data Modeling`
 Interactive dashboard analyzing 3.9K customer records (avg. purchase $59.76, avg. rating 3.75/5) across category, shipping type, age group, and subscription status, surfacing that 92%+ of customers are non-subscribers, a clear retention opportunity.
-🔗 [Dashboard](#) *(add link)*
+
 
 **☁️ Swiftway — Cloud-Native Driver Booking App**
 `AWS · Lambda · DynamoDB · Cognito · SNS · Amplify`
